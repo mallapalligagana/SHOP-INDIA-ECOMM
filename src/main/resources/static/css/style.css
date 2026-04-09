@@ -1,0 +1,121 @@
+@charset "ISO-8859-1";
+
+.card-sh {
+	box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+.cat-div {
+	box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+}
+
+.error {
+	color: red;
+}
+
+nav.navbar.bg-primary, .search, .container-fluid.bg-primary.text-center
+	{
+	background: linear-gradient(to right, black, red) !important;
+	color: white;
+	font-weight: bold;
+}
+
+.custom-btn {
+	background: linear-gradient(to right, red, black) !important;
+	color: white;
+	font-weight: bold;
+}
+
+.cutom-col {
+	background: linear-gradient(to right, red, skyblue) !important;
+	color: white !important;
+	font-weight: bold;
+	border-left: 5px solid #0000ff;
+}
+
+.bg-custom {
+  background-color: #5a6466; 
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/*Category card */
+
+.category-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 55%;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background-color: #f0f0f0;
+}
+
+.category-card img {
+  border-radius: 20%;
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.1);
+}
+
+.category-card-text {
+  margin-top: 10px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.category-card:hover .category-card-text {
+  color: #E4080A;
+}
+
+/*  product card css  */
+
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 1rem;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  background-color: #f8f9fa;
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+  border-radius: 10px;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card-text {
+  margin-top: 10px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.product-card:hover .product-card-text {
+  color: #E4080A;
+}
+
+.hr-image{
+	
+	height:280px;
+	width:600px;
+}
